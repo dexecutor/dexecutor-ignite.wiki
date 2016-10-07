@@ -22,6 +22,8 @@ To distribute the execution of tasks using Apache Ignite, you have to use `Ignit
 
 ```java
 
+DefaultDependentTasksExecutor<Integer, Integer> dexecutor = newTaskExecutor(ignite.compute());
+
 private DefaultDependentTasksExecutor<Integer, Integer> newTaskExecutor(final IgniteCompute igniteCompute) {
 		DependentTasksExecutorConfig<Integer, Integer> config = new DependentTasksExecutorConfig<Integer, Integer>(
 				new IgniteExecutionEngine<Integer, Integer>(igniteCompute), new SleepyTaskProvider());
