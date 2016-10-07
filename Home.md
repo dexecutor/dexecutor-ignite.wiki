@@ -31,6 +31,6 @@ private DefaultDependentTasksExecutor<Integer, Integer> newTaskExecutor(final Ig
 	}
 ``` 
 ### Step 4: Execution
-
+![](https://s6.postimg.org/4hq57mbrl/dexecutor_ignite_execution.png)
 
 Refer [this example](https://github.com/dexecutor/dexecutor-ignite/blob/master/src/test/java/com/github/dexecutor/ignite/Node.java) for more detail.
