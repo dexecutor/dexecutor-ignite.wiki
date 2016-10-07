@@ -31,6 +31,19 @@ private DefaultDependentTasksExecutor<Integer, Integer> newTaskExecutor(final Ig
 	}
 ``` 
 ### Step 4: Execution
+Open three terminals and execute the following :
+#### Terminal #1
+```bash
+  mvn test-compile exec:java -Djava.net.preferIPv4Stack=true -Dexec.mainClass="com.github.dexecutor.ignite.Node" -Dexec.classpathScope="test" -Dexec.args="s node-A"
+```
+#### Terminal #2
+```bash
+ mvn test-compile exec:java -Djava.net.preferIPv4Stack=true -Dexec.mainClass="com.github.dexecutor.ignite.Node" -Dexec.classpathScope="test" -Dexec.args="s node-B"
+```
+##### Terminal #3
+```bash
+  mvn test-compile exec:java  -Dexec.classpathScope="test" -Djava.net.preferIPv4Stack=true -Dexec.mainClass="com.github.dexecutor.ignite.Node" -Dexec.args="m node-C"
+```
 ![](https://s6.postimg.org/4hq57mbrl/dexecutor_ignite_execution.png)
 
 Refer [this example](https://github.com/dexecutor/dexecutor-ignite/blob/master/src/test/java/com/github/dexecutor/ignite/Node.java) for more detail.
