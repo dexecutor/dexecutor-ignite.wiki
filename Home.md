@@ -52,3 +52,5 @@ Open three terminals and execute the following :
 ![](https://s6.postimg.org/4hq57mbrl/dexecutor_ignite_execution.png)
 
 Refer [this example](https://github.com/dexecutor/dexecutor-ignite/blob/master/src/test/java/com/github/dexecutor/ignite/Node.java) for more detail.
+
+Refer [this blog](https://reachmnadeem.wordpress.com/2016/10/08/multi-node-distributed-execution-using-ignite-and-dexecutor/) for more detail
