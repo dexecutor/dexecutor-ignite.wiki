@@ -22,7 +22,12 @@ To distribute the execution of tasks using Apache Ignite, you have to use `Ignit
 
 ```java
 
-DefaultDependentTasksExecutor<Integer, Integer> dexecutor = newTaskExecutor(ignite.compute());
+if (isMaster) {
+        DefaultDependentTasksExecutor<Integer, Integer> dexecutor = newTaskExecutor(ignite.compute());
+
+	buildGraph(dexecutor);
+	dexecutor.execute(ExecutionConfig.TERMINATING);
+}
 
 private DefaultDependentTasksExecutor<Integer, Integer> newTaskExecutor(final IgniteCompute igniteCompute) {
 		DependentTasksExecutorConfig<Integer, Integer> config = new DependentTasksExecutorConfig<Integer, Integer>(
